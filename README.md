@@ -19,7 +19,12 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
   -H "X-API-Key: YOUR_API_KEY"
 ```
 
-返回当前全部比赛的比分、状态、胜率与 xG。Python 示例见 [examples/quickstart.py](./examples/quickstart.py)。完整文档见官网，或在 RapidAPI 上直接试：https://rapidapi.com/keithwyong/api/opuas
+返回当前全部比赛的比分、状态、胜率与 xG。Python 示例见 [examples/quickstart.py](./examples/quickstart.py)。
+
+- **Python SDK**：[opuas-python](https://github.com/KEithwy1030/opuas-python)（零依赖）
+- **MCP Server**：[opuas-mcp](https://github.com/KEithwy1030/opuas-mcp)（给 Claude / Cursor 等 AI 客户端直接查数据）
+
+完整文档见官网，或在 RapidAPI 上直接试：https://rapidapi.com/keithwyong/api/opuas
 
 ## 数据覆盖 Coverage
 
