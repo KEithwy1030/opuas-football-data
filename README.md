@@ -7,7 +7,7 @@ Live scores, win probability, xG, match events and pre-match intelligence throug
 
 🌐 官网 Website: https://opuas.kaimoweb.cloud
 💬 交流群 Community: https://t.me/oldkclub
-📧 商务联系: sales@kaimoweb.cloud
+📧 商务联系: hannah@kaimoweb.cloud
 
 ## 快速开始 Quick Start
 
@@ -54,5 +54,5 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 
 ## 联系 Contact
 
-- 邮箱：sales@kaimoweb.cloud
+- 邮箱：hannah@kaimoweb.cloud
 - Telegram 交流群：https://t.me/oldkclub
