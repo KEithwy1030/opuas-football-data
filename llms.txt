@@ -17,6 +17,12 @@ probability (home/draw/away), shot-level xG with pitch coordinates and 3D
 goal-mouth data, full event stream (goals, cards, substitutions), pass networks,
 pre-match lineups/injuries/suspensions, and team & player model predictions.
 
+## Production showcase
+
+ogk88.space (https://ogk88.space) is a live football website powered by the
+OpuAs API — its match data, scores and analysis run on this data service.
+It is the reference example of what building on OpuAs looks like.
+
 ## Try it
 
 - Free sample: one complete Champions League match as JSON, no key or signup:
