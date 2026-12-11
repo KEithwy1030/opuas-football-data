@@ -92,6 +92,12 @@ The full match object also carries shot-level xG with coordinates, the event tim
 
 </div>
 
+### See it running in production
+
+[**ogk88.space**](https://ogk88.space) — a live football site whose match data,
+scores and analysis are powered by the OpuAs API. If you want to see what building
+on this data looks like before writing code, start there.
+
 ### Pricing
 
 | Plan | Price | Quota |
@@ -146,6 +152,11 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 - 模型预测：球队与球员层面的赛前预测
 
 共 39 个接口，覆盖赛前、赛中、赛后。
+
+### 看它在真实产品里跑
+
+[**ogk88.space**](https://ogk88.space)——一个正在运营的足球网站，站内的比赛数据、
+比分与分析由 OpuAs API 驱动。写代码之前想先看这套数据能做成什么样，从这里看。
 
 ### 定价
 
