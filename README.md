@@ -12,6 +12,8 @@
 [![Free Sample](https://img.shields.io/badge/free_sample-no_key_needed-d9b96c?style=flat-square)](https://opuas.kaimoweb.cloud/sample)
 [![RapidAPI](https://img.shields.io/badge/RapidAPI-try_it_now-0055da?style=flat-square)](https://rapidapi.com/keithwyong/api/opuas)
 [![Kaggle](https://img.shields.io/badge/Kaggle-free_dataset-20beff?style=flat-square)](https://www.kaggle.com/datasets/keithwy/epl-3d-shots-xg-and-pass-matrix-opuas-sample)
+[![Stars](https://img.shields.io/github/stars/KEithwy1030/opuas-football-data?style=flat-square&color=d9b96c)](https://github.com/KEithwy1030/opuas-football-data/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/KEithwy1030/opuas-football-data?style=flat-square&color=00c389)](https://github.com/KEithwy1030/opuas-football-data/commits/main)
 
 [English](#english) · [中文](#中文)
 
@@ -42,6 +44,24 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 
 Returns every current match with live score, status, win probability and xG. Python example: [`examples/quickstart.py`](examples/quickstart.py).
 
+<details>
+<summary><b>What one match looks like (real response, trimmed)</b></summary>
+
+```json
+{
+  "league": "UEFA Europa League",
+  "teams": { "home": { "name": "Bayer 04 Leverkusen", "score": 4 },
+             "away": { "name": "Beşiktaş", "score": 0 } },
+  "score": { "home": 4, "away": 0 },
+  "expected_goals": { "home": 3.899, "away": 0.867, "home_shots": 26, "away_shots": 16 },
+  "win_probability": { "home": 0.6528, "draw": 0.1782, "away": 0.1691 }
+}
+```
+
+The full match object also carries shot-level xG with coordinates, the event timeline, pass network and lineups — see the [free sample](https://opuas.kaimoweb.cloud/sample).
+
+</details>
+
 **SDKs & tools**
 
 | Tool | What it does |
@@ -67,6 +87,9 @@ Returns every current match with live score, status, win probability and xG. Pyt
 
 <div align="center">
 <img src="assets/pass-network.png" width="760" alt="Man City pass network — 731 passes">
+
+*Pass network from the free Kaggle sample — node position = average location, edge width = pass count.*
+
 </div>
 
 ### Pricing
@@ -77,10 +100,8 @@ Returns every current match with live score, status, win probability and xG. Pyt
 | Starter | $29/mo | 50,000 req/day |
 | Pro | $49/mo | 200,000 req/day |
 | Scale | $99/mo | 1,000,000 req/day |
-| Custom | from $199/mo | Custom leagues / history packs / dedicated limits |
-| Enterprise | from $500/mo | Private deployment / SLA / 1-on-1 |
 
-Self-serve upgrade on the website — same key, no re-integration. Custom & enterprise: [opuas.kaimoweb.cloud/enterprise](https://opuas.kaimoweb.cloud/enterprise)
+Self-serve upgrade on the website — same key, no re-integration. Custom leagues, history packs, private deployment: [enterprise page](https://opuas.kaimoweb.cloud/enterprise) (from $199/mo).
 
 ---
 
@@ -134,10 +155,8 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 | Starter | $29/月 | 50,000 次/天 |
 | Pro | $49/月 | 200,000 次/天 |
 | Scale | $99/月 | 1,000,000 次/天 |
-| 定制 Custom | $199/月起 | 定制联赛 / 历史数据包 / 专属限额 |
-| 企业 Enterprise | $500/月起 | 私有化部署 / SLA / 1 对 1 |
 
-自助订阅在官网完成，升级不换 Key。企业与定制：[opuas.kaimoweb.cloud/enterprise](https://opuas.kaimoweb.cloud/enterprise)
+自助订阅在官网完成，升级不换 Key。定制联赛、历史数据包、私有化部署见[企业页](https://opuas.kaimoweb.cloud/enterprise)（$199/月起）。
 
 ---
 
