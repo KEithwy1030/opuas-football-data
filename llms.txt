@@ -1,30 +1,47 @@
-# MatchStats — 实时足球数据 API（to B 服务）
+# OpuAs — Real-Time Football Data API
 
-> 官网：https://match-stats-keithwys-projects.vercel.app/
-> GitHub：https://github.com/KEithwy1030/MatchStats
-> 商务：KEithWYong@Gmail.com ｜ Telegram：https://t.me/oldkclub
+> Website: https://opuas.kaimoweb.cloud
+> Free sample (no key): https://opuas.kaimoweb.cloud/sample
+> API docs: https://opuas.kaimoweb.cloud/api-docs
+> Contact: hannah@kaimoweb.cloud
 
-## 这是什么
+## What it is
 
-MatchStats 是为开发者与 AI Agent 打造的实时足球数据 API 服务。
-双源聚合：Football-Data.org（欧洲主流联赛：英超、西甲、意甲、德甲、法甲、欧冠等的比分、赛程、积分榜、射手榜）
-+ 中国竞彩官网（官方比赛编号、赔率、中文队名）。数据约每 20 分钟自动更新。
+OpuAs is a real-time football (soccer) data API for developers, analysts and AI agents.
+It covers 10 competitions — Premier League, La Liga, Serie A, Bundesliga, Ligue 1,
+Champions League, Europa League, Conference League, Eliteserien, Superliga
+(K League coming soon) — with 39 endpoints across pre-match, in-play and post-match.
 
-技术栈：FastAPI + Supabase。生产环境 API 为只读策略，API Key 鉴权。
-另有 Grok 驱动的比赛深度预测情报层（/predictions）。
+Data includes: live scores and match status (minute-level updates), live win
+probability (home/draw/away), shot-level xG with pitch coordinates and 3D
+goal-mouth data, full event stream (goals, cards, substitutions), pass networks,
+pre-match lineups/injuries/suspensions, and team & player model predictions.
 
-## 合作方式（to B）
+## Try it
 
-1. 数据 API 授权：准实时数据接口，API Key 开通即用，适合足球分析产品、机器人、数据看板。
-2. 源码授权：直播站整站源码授权（含部署指导），按年授权，不卖断。
-3. 定制开发：新增数据源对接、私有化部署、长期技术支持。
+- Free sample: one complete Champions League match as JSON, no key or signup:
+  https://opuas.kaimoweb.cloud/sample
+- Free trial key: 7 days, 1,000 requests/day, self-serve on the sample page.
+- RapidAPI: https://rapidapi.com/keithwyong/api/opuas
+- Python SDK: https://github.com/KEithwy1030/opuas-python
+- MCP server (Claude/Cursor): https://github.com/KEithwy1030/opuas-mcp
+- Free Kaggle dataset + notebook: https://www.kaggle.com/datasets/keithwy/epl-3d-shots-xg-and-pass-matrix-opuas-sample
 
-## 快速开始
+## Pricing (USD)
 
-健康检查（公开接口，无需 Key）：
-curl https://match-stats-keithwys-projects.vercel.app/api/v1/health
+- Trial: free, 7 days, 1,000 requests/day
+- Starter: $29/month, 50,000 requests/day
+- Pro: $49/month, 200,000 requests/day
+- Scale: $99/month, 1,000,000 requests/day
+- Custom / enterprise (custom leagues, history packs, private deployment):
+  from $199/month — https://opuas.kaimoweb.cloud/enterprise
 
-授权接口示例（联系商务获取 API Key 后调用）：
-curl -H "X-API-Key: YOUR_API_KEY" https://match-stats-keithwys-projects.vercel.app/api/v1/fd/matches
+Self-serve upgrade keeps the same API key. Payment via PayPal.
 
-开源核心代码遵循 Open Core 模式：核心代码开源，生产数据 API 仅对授权用户开放。
+## Notes
+
+- This repository is the public storefront and examples; the production system
+  runs separately. Start with the free sample and API docs above.
+- Data is collected and processed by OpuAs' own pipeline. It is a data service,
+  not an official league data license; buyers who need official licensing
+  documents should contact the leagues directly.
