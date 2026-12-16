@@ -6,7 +6,7 @@
 
 **Live scores · win probability · shot-level xG with coordinates · pass networks · lineups & injuries**
 
-10 competitions · 39 endpoints · updates every minute · free sample, no key needed
+18 competitions · 39 endpoints · updates every minute · free sample, no key needed
 
 [![Website](https://img.shields.io/badge/website-opuas.kaimoweb.cloud-00c389?style=flat-square)](https://opuas.kaimoweb.cloud?utm_source=github)
 [![Free Sample](https://img.shields.io/badge/free_sample-no_key_needed-d9b96c?style=flat-square)](https://opuas.kaimoweb.cloud/sample?utm_source=github)
@@ -73,7 +73,7 @@ The full match object also carries shot-level xG with coordinates, the event tim
 
 ### Coverage
 
-**10 competitions** — Premier League · La Liga · Serie A · Bundesliga · Ligue 1 · Champions League · Europa League · Conference League · Eliteserien · Superliga *(K League coming soon)*
+**18 competitions** — Premier League · La Liga · Serie A · Bundesliga · Ligue 1 · Champions League · Europa League · Conference League (full/live), plus K League 1 & 2, Eliteserien, Danish Superliga, J1 League, MLS, Brasileirao and more (extended)
 
 - Live scores & match status, minute-level updates
 - Live win probability (home / draw / away), rolling with the match
@@ -84,6 +84,14 @@ The full match object also carries shot-level xG with coordinates, the event tim
 - Model predictions: team & player level, before kickoff
 
 39 endpoints across pre-match, in-play and post-match.
+
+### K League 1 & 2 event data
+
+The closing segment of both Korean divisions is in: **K League 1 — 28 matches (2026-11-01 to 2026-12-06), K League 2 — 31 matches (2026-11-01 to 2026-12-05)**, with full standings, shot-level xG, event timelines and pass networks. One real example: Daejeon vs Ulsan (2026-12-06) returns 36 shots with xG, 1,692 events and 241 pass-network edges. Honest limits: closing segment only, not a full season; predicted lineups / injuries for K League are not populated yet.
+
+Runnable example (works keyless for the sample payload): [`examples/kleague_xg_pass_network.py`](examples/kleague_xg_pass_network.py) · Free trial key: [opuas.kaimoweb.cloud/go/github](https://opuas.kaimoweb.cloud/go/github)
+
+Which league's event data do you keep failing to find? Tell us — [hannah@kaimoweb.cloud](mailto:hannah@kaimoweb.cloud) — the most-requested league gets prioritised.
 
 <div align="center">
 <img src="assets/pass-network.png" width="760" alt="Man City pass network — 731 passes">
@@ -141,7 +149,7 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 
 ### 数据覆盖
 
-**10 大赛事**——英超 · 西甲 · 意甲 · 德甲 · 法甲 · 欧冠 · 欧联 · 欧协联 · 挪超 · 丹超 *（韩K 即将上线）*
+**18 大赛事**——英超 · 西甲 · 意甲 · 德甲 · 法甲 · 欧冠 · 欧联 · 欧协联（全量/实时），以及韩K1/K2、挪超、丹超、J1、MLS、巴甲等拓展赛事
 
 - 实时比分与比赛状态，分钟级更新
 - 实时胜率（主胜 / 平 / 客胜），随比赛进程滚动
@@ -152,6 +160,14 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 - 模型预测：球队与球员层面的赛前预测
 
 共 39 个接口，覆盖赛前、赛中、赛后。
+
+### 韩K1/K2 事件数据
+
+韩K两个级别的收官段已上线：**韩K1 共 28 场（2026-11-01 到 12-06）、韩K2 共 31 场（11-01 到 12-05）**，带完整积分榜、逐脚射门 xG、事件流与传球网络。真实例子：大田 vs 蔚山（12-06）单场 36 脚带 xG 射门、1,692 个事件、241 条传球边。局限说清：只有收官段、不是全季；韩K赛前预计首发与伤停还没数据。
+
+可跑示例（免 Key 先看样本结构）：[`examples/kleague_xg_pass_network.py`](examples/kleague_xg_pass_network.py) · 免费试用 Key：[opuas.kaimoweb.cloud/go/github](https://opuas.kaimoweb.cloud/go/github)
+
+你最缺哪个联赛的事件数据？回邮件告诉我们 [hannah@kaimoweb.cloud](mailto:hannah@kaimoweb.cloud)，呼声最高的优先排。
 
 ### 看它在真实产品里跑
 
