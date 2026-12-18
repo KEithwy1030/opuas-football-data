@@ -4,9 +4,11 @@
 
 # OpuAs — Real-Time Football Data API
 
-**Live scores · win probability · shot-level xG with coordinates · pass networks · lineups & injuries**
+**Live win probability curves · standings & scorers in one API · Chinese entity names & support · 2018–2026 history buyout**
 
-18 competitions · 39 endpoints · updates every minute · free sample, no key needed
+Shot-level xG, pass networks and full event timelines included as standard on every plan.
+
+10 live competitions + K League 1/2 closing-phase data · free account 300 req/day, no card · free sample, no key needed
 
 [![Website](https://img.shields.io/badge/website-opuas.kaimoweb.cloud-00c389?style=flat-square)](https://opuas.kaimoweb.cloud?utm_source=github)
 [![Free Sample](https://img.shields.io/badge/free_sample-no_key_needed-d9b96c?style=flat-square)](https://opuas.kaimoweb.cloud/sample?utm_source=github)
@@ -36,7 +38,7 @@ One complete Champions League match as JSON — shots, events, pass network, lin
 ### Quick start
 
 ```bash
-# 1. Get a free key (7 days, 1,000 requests/day): https://opuas.kaimoweb.cloud/sample?utm_source=github
+# 1. Get a free account (300 requests/day forever, no card; 7-day trial boosts to 1,000/day): https://opuas.kaimoweb.cloud/go/github
 # 2. Call the API
 curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
   -H "X-API-Key: YOUR_API_KEY"
@@ -73,15 +75,13 @@ The full match object also carries shot-level xG with coordinates, the event tim
 
 ### Coverage
 
-**18 competitions** — Premier League · La Liga · Serie A · Bundesliga · Ligue 1 · Champions League · Europa League · Conference League (full/live), plus K League 1 & 2, Eliteserien, Danish Superliga, J1 League, MLS, Brasileirao and more (extended)
+**10 live competitions** — Premier League · La Liga · Serie A · Bundesliga · Ligue 1 · Champions League · Europa League · Conference League · Eliteserien · Danish Superliga, plus K League 1 & 2 closing-phase data already live (extended schedule coverage: Championship, Brasileirao, MLS, J1, Eredivisie, Primeira Liga)
 
-- Live scores & match status, minute-level updates
-- Live win probability (home / draw / away), rolling with the match
-- Shot-level xG with pitch coordinates and 3D goal-mouth data
-- Full event stream: goals, cards, substitutions
-- Pass networks: who passes to whom, weighted
-- Pre-match intelligence: lineups, injuries, suspensions
-- Model predictions: team & player level, before kickoff
+- **Live win probability curve** (home / draw / away), minute by minute, with full per-match history for backtesting
+- **Standings, top scorers and fixtures in the same API** as events and probabilities
+- **Chinese entity names** (EN/ZH entity map) and Chinese-language support
+- **2018–2026 historical buyout**: own the archive once ($49/season, $249 full, $449 with 12 months of updates)
+- Standard on every plan: shot-level xG with coordinates, pass networks (who passes to whom, weighted), full event stream, lineups & injuries
 
 39 endpoints across pre-match, in-play and post-match.
 
@@ -110,7 +110,8 @@ on this data looks like before writing code, start there.
 
 | Plan | Price | Quota |
 |---|---|---|
-| Trial | Free, 7 days | 1,000 req/day |
+| Free | $0 forever, no card | 300 req/day, every endpoint (last 90 days) |
+| Trial boost | Free, 7 days | 1,000 req/day |
 | Starter | $29/mo | 50,000 req/day |
 | Pro | $49/mo | 200,000 req/day |
 | Scale | $99/mo | 1,000,000 req/day |
@@ -130,7 +131,7 @@ Self-serve upgrade on the website — same key, no re-integration. Custom league
 ### 快速开始
 
 ```bash
-# 1. 免费领 Key（7 天，每天 1,000 次）：https://opuas.kaimoweb.cloud/sample?utm_source=github
+# 1. 免费开户（每天 300 次，免绑卡；7 天试用升至每天 1,000 次）：https://opuas.kaimoweb.cloud/go/github
 # 2. 调接口
 curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
   -H "X-API-Key: YOUR_API_KEY"
@@ -149,15 +150,13 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 
 ### 数据覆盖
 
-**18 大赛事**——英超 · 西甲 · 意甲 · 德甲 · 法甲 · 欧冠 · 欧联 · 欧协联（全量/实时），以及韩K1/K2、挪超、丹超、J1、MLS、巴甲等拓展赛事
+**10 大实时赛事**——英超 · 西甲 · 意甲 · 德甲 · 法甲 · 欧冠 · 欧联 · 欧协联 · 挪超 · 丹超，韩K1/K2 收官数据已上线（拓展赛程覆盖：英冠、巴甲、MLS、J1、荷甲、葡超）
 
-- 实时比分与比赛状态，分钟级更新
-- 实时胜率（主胜 / 平 / 客胜），随比赛进程滚动
-- 射门级 xG，带球场坐标与 3D 球门数据
-- 完整事件流：进球、红黄牌、换人
-- 传球网络：谁传给谁，带权重
-- 赛前情报：首发阵容、伤停、停赛
-- 模型预测：球队与球员层面的赛前预测
+- **实时胜率曲线**（主胜 / 平 / 客胜），分钟级滚动，带全场历史可回测
+- **积分榜、射手榜、赛程与事件、胜率同一个 API**
+- **中英文实体映射**与中文支持
+- **2018–2026 历史数据一次买断**（单赛季 $49、全量 $249、带 12 个月更新 $449）
+- 每档标配：射门级 xG 带坐标、传球网络、完整事件流、首发与伤停
 
 共 39 个接口，覆盖赛前、赛中、赛后。
 
@@ -178,6 +177,7 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 
 | 套餐 | 价格 | 额度 |
 |---|---|---|
+| Free 免费账户 | $0，免绑卡 | 300 次/天，全接口（近 90 天） |
 | 试用 Trial | 免费 7 天 | 1,000 次/天 |
 | Starter | $29/月 | 50,000 次/天 |
 | Pro | $49/月 | 200,000 次/天 |
