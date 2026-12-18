@@ -8,14 +8,15 @@
 ## What it is
 
 OpuAs is a real-time football (soccer) data API for developers, analysts and AI agents.
-It covers 10 competitions — Premier League, La Liga, Serie A, Bundesliga, Ligue 1,
-Champions League, Europa League, Conference League, Eliteserien, Superliga
-(K League coming soon) — with 39 endpoints across pre-match, in-play and post-match.
+It covers 10 live competitions — Premier League, La Liga, Serie A, Bundesliga, Ligue 1,
+Champions League, Europa League, Conference League, Eliteserien, Danish Superliga —
+plus K League 1/2 closing-phase data already live. Main selling points: minute-by-minute
+live win probability curves (with full history), standings + top scorers + fixtures in
+one API, Chinese (EN/ZH) entity names and Chinese support, and a one-time 2018-2026
+historical buyout ($49/season, $249 full, $449 with 12 months of updates).
 
-Data includes: live scores and match status (minute-level updates), live win
-probability (home/draw/away), shot-level xG with pitch coordinates and 3D
-goal-mouth data, full event stream (goals, cards, substitutions), pass networks,
-pre-match lineups/injuries/suspensions, and team & player model predictions.
+Standard on every plan: shot-level xG/xGOT with coordinates, player-to-player pass
+networks, full event stream (~1,700 events/match), lineups/injuries, standings, scorers.
 
 ## Production showcase
 
@@ -27,7 +28,8 @@ It is the reference example of what building on OpuAs looks like.
 
 - Free sample: one complete Champions League match as JSON, no key or signup:
   https://opuas.kaimoweb.cloud/sample
-- Free trial key: 7 days, 1,000 requests/day, self-serve on the sample page.
+- Free account: 300 requests/day forever, no card, every endpoint incl. win probability
+  (last 90 days); 7-day trial boosts to 1,000 requests/day.
 - RapidAPI: https://rapidapi.com/keithwyong/api/opuas
 - Python SDK: https://github.com/KEithwy1030/opuas-python
 - MCP server (Claude/Cursor): https://github.com/KEithwy1030/opuas-mcp
@@ -35,7 +37,8 @@ It is the reference example of what building on OpuAs looks like.
 
 ## Pricing (USD)
 
-- Trial: free, 7 days, 1,000 requests/day
+- Free: $0 forever, 300 requests/day, no card, every endpoint (last 90 days)
+- Trial boost: free, 7 days, 1,000 requests/day
 - Starter: $29/month, 50,000 requests/day
 - Pro: $49/month, 200,000 requests/day
 - Scale: $99/month, 1,000,000 requests/day
