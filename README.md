@@ -196,3 +196,13 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 
 - Email: [hannah@kaimoweb.cloud](mailto:hannah@kaimoweb.cloud)
 - Telegram 交流群: [t.me/oldkclub](https://t.me/oldkclub)
+
+## Data guides & comparisons
+
+- [Football Data API overview](https://opuas.kaimoweb.cloud/football-data-api?utm_source=github) — coverage, pricing (Free 1,000/day, no card), endpoints
+- [Live Win Probability API](https://opuas.kaimoweb.cloud/live-win-probability-api?utm_source=github) — minute-by-minute home/draw/away curve, backtestable history
+- [xG API](https://opuas.kaimoweb.cloud/xg-api?utm_source=github) — every shot with xG, xGOT and coordinates
+- [Pass Network API](https://opuas.kaimoweb.cloud/pass-network-api?utm_source=github) — player nodes + weighted pass edges per match
+- [Historical football data buyout](https://opuas.kaimoweb.cloud/historical-football-data?utm_source=github) — one-time 2018-2026 archive (SQLite/Parquet), no subscription
+- [Football data API for AI agents](https://opuas.kaimoweb.cloud/guides/football-data-api-for-ai-agents?utm_source=github) — MCP + REST setup
+- [Honest comparisons](https://opuas.kaimoweb.cloud/compare/?utm_source=github) — including where other APIs are broader or cheaper
