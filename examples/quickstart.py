@@ -4,7 +4,7 @@
 Usage:
     OPUAS_API_KEY=your_key python3 examples/quickstart.py
 
-Get a free 7-day trial key at https://opuas.kaimoweb.cloud/#contact
+Get a free API key (1,000 requests/day forever, no card; optional 7-day evaluation trial at 5,000/day) at https://opuas.kaimoweb.cloud/go/github
 """
 import json
 import os
@@ -13,7 +13,7 @@ import urllib.request
 
 API_KEY = os.environ.get("OPUAS_API_KEY", "")
 if not API_KEY:
-    sys.exit("Set OPUAS_API_KEY first (free trial: https://opuas.kaimoweb.cloud/#contact)")
+    sys.exit("Set OPUAS_API_KEY first (free API key, 1,000 requests/day, no card: https://opuas.kaimoweb.cloud/go/github)")
 
 req = urllib.request.Request(
     "https://opuas.kaimoweb.cloud/api/v1/matches/live-feed",
