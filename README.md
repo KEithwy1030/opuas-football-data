@@ -217,3 +217,9 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 - [K联赛数据 API（中文）](https://opuas.kaimoweb.cloud/zh/k-league-data-api?utm_source=seo_kw_zh_k_league_data_api_github) — K League 数据接入说明
 - [免费足球数据 API（中文）](https://opuas.kaimoweb.cloud/zh/free-football-data-api?utm_source=seo_kw_zh_free_football_data_api_github) — 免费额度与接入说明
 - [xG 数据 API（中文）](https://opuas.kaimoweb.cloud/zh/xg-data-api?utm_source=seo_kw_zh_xg_data_api_github) — 射门级 xG 与坐标数据
+
+## Marketplaces & directories
+
+- [OpuAs on RapidAPI](https://rapidapi.com/keithwyong/api/opuas) — subscribe via RapidAPI; free tier 1,000 requests/day, no card.
+- [Live Win Probability API on RapidAPI](https://rapidapi.com/keithwyong/api/live-win-probability-api) — single-purpose live home/draw/away win probability endpoint.
+- [OpuAs MCP Server on TensorBlock](https://tensorblock.co/mcp/servers/github-keithwy1030-opuas-mcp-83877f31) — MCP server profile (stdio, optional API key) for Claude Desktop, Cursor and other MCP clients.
