@@ -12,7 +12,7 @@ sample rotates across recent finished matches):
 
     python3 examples/kleague_xg_pass_network.py
 
-Set OPUAS_API_KEY (free 7-day trial, 1,000 req/day, no card:
+Set OPUAS_API_KEY (free API key, 1,000 req/day forever, no card; optional 7-day evaluation trial at 5,000/day:
 https://opuas.kaimoweb.cloud/go/github) to also list K League
 matches, the KL1 standings, and one match's xG shots + pass network.
 """
@@ -52,7 +52,7 @@ def main():
     key = os.environ.get("OPUAS_API_KEY")
     if not key:
         print("\nSet OPUAS_API_KEY to list K League 1/2 matches and standings.")
-        print("Free trial key: https://opuas.kaimoweb.cloud/go/github")
+        print("Free API key (1,000 req/day, no card): https://opuas.kaimoweb.cloud/go/github")
         return
 
     for league in ("KL1", "KL2"):
