@@ -17,6 +17,7 @@ historical buyout ($49/season, $249 full, $449 with 12 months of updates).
 
 Standard on every plan: shot-level xG/xGOT with coordinates, player-to-player pass
 networks, full event stream (~1,700 events/match), lineups/injuries, standings, scorers.
+No odds/betting data — match data only.
 
 ## Production showcase
 
@@ -28,8 +29,8 @@ It is the reference example of what building on OpuAs looks like.
 
 - Free sample: one complete Champions League match as JSON, no key or signup:
   https://opuas.kaimoweb.cloud/sample
-- Free account: 300 requests/day forever, no card, every endpoint incl. win probability
-  (last 90 days); 7-day trial boosts to 1,000 requests/day.
+- Free account: 1,000 requests/day forever, no card, every endpoint incl. win probability
+  (last 30 days + live); optional 7-day evaluation trial at 5,000 requests/day (last 90 days).
 - RapidAPI: https://rapidapi.com/keithwyong/api/opuas
 - Python SDK: https://github.com/KEithwy1030/opuas-python
 - MCP server (Claude/Cursor): https://github.com/KEithwy1030/opuas-mcp
@@ -37,8 +38,8 @@ It is the reference example of what building on OpuAs looks like.
 
 ## Pricing (USD)
 
-- Free: $0 forever, 300 requests/day, no card, every endpoint (last 90 days)
-- Trial boost: free, 7 days, 1,000 requests/day
+- Free: $0 forever, 1,000 requests/day, no card, every endpoint (last 30 days + live)
+- 7-day evaluation trial: free, 7 days, 5,000 requests/day (last 90 days)
 - Starter: $29/month, 50,000 requests/day
 - Pro: $49/month, 200,000 requests/day
 - Scale: $99/month, 1,000,000 requests/day
