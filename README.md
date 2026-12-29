@@ -8,7 +8,7 @@
 
 Shot-level xG, pass networks and full event timelines included as standard on every plan.
 
-10 live competitions + K League 1/2 closing-phase data · free account 300 req/day, no card · free sample, no key needed
+10 live competitions + K League 1/2 closing-phase data · free account 1,000 req/day forever, no card · free sample, no key needed
 
 [![Website](https://img.shields.io/badge/website-opuas.kaimoweb.cloud-00c389?style=flat-square)](https://opuas.kaimoweb.cloud?utm_source=github)
 [![Free Sample](https://img.shields.io/badge/free_sample-no_key_needed-d9b96c?style=flat-square)](https://opuas.kaimoweb.cloud/sample?utm_source=github)
@@ -38,7 +38,7 @@ One complete Champions League match as JSON — shots, events, pass network, lin
 ### Quick start
 
 ```bash
-# 1. Get a free account (300 requests/day forever, no card; 7-day trial boosts to 1,000/day): https://opuas.kaimoweb.cloud/go/github
+# 1. Get a free account (1,000 requests/day forever, no card, last 30 days + live; optional 7-day evaluation trial at 5,000/day, last 90 days): https://opuas.kaimoweb.cloud/go/github
 # 2. Call the API
 curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
   -H "X-API-Key: YOUR_API_KEY"
@@ -82,6 +82,7 @@ The full match object also carries shot-level xG with coordinates, the event tim
 - **Chinese entity names** (EN/ZH entity map) and Chinese-language support
 - **2018–2026 historical buyout**: own the archive once ($49/season, $249 full, $449 with 12 months of updates)
 - Standard on every plan: shot-level xG with coordinates, pass networks (who passes to whom, weighted), full event stream, lineups & injuries
+- No odds/betting data — match data only
 
 39 endpoints across pre-match, in-play and post-match.
 
@@ -89,7 +90,7 @@ The full match object also carries shot-level xG with coordinates, the event tim
 
 The closing segment of both Korean divisions is in: **K League 1 — 28 matches (2026-11-01 to 2026-12-06), K League 2 — 31 matches (2026-11-01 to 2026-12-05)**, with full standings, shot-level xG, event timelines and pass networks. One real example: Daejeon vs Ulsan (2026-12-06) returns 36 shots with xG, 1,692 events and 241 pass-network edges. Honest limits: closing segment only, not a full season; predicted lineups / injuries for K League are not populated yet.
 
-Runnable example (works keyless for the sample payload): [`examples/kleague_xg_pass_network.py`](examples/kleague_xg_pass_network.py) · Free trial key: [opuas.kaimoweb.cloud/go/github](https://opuas.kaimoweb.cloud/go/github)
+Runnable example (works keyless for the sample payload): [`examples/kleague_xg_pass_network.py`](examples/kleague_xg_pass_network.py) · Free API key (1,000 req/day, no card): [opuas.kaimoweb.cloud/go/github](https://opuas.kaimoweb.cloud/go/github)
 
 Which league's event data do you keep failing to find? Tell us — [hannah@kaimoweb.cloud](mailto:hannah@kaimoweb.cloud) — the most-requested league gets prioritised.
 
@@ -110,8 +111,8 @@ on this data looks like before writing code, start there.
 
 | Plan | Price | Quota |
 |---|---|---|
-| Free | $0 forever, no card | 300 req/day, every endpoint (last 90 days) |
-| Trial boost | Free, 7 days | 1,000 req/day |
+| Free | $0 forever, no card | 1,000 req/day, every endpoint (last 30 days + live) |
+| 7-day evaluation trial | Free, 7 days | 5,000 req/day (last 90 days) |
 | Starter | $29/mo | 50,000 req/day |
 | Pro | $49/mo | 200,000 req/day |
 | Scale | $99/mo | 1,000,000 req/day |
@@ -131,7 +132,7 @@ Self-serve upgrade on the website — same key, no re-integration. Custom league
 ### 快速开始
 
 ```bash
-# 1. 免费开户（每天 300 次，免绑卡；7 天试用升至每天 1,000 次）：https://opuas.kaimoweb.cloud/go/github
+# 1. 免费开户（每天 1,000 次永久免费，免绑卡，近 30 天 + live；可选 7 天评估试用每天 5,000 次，近 90 天）：https://opuas.kaimoweb.cloud/go/github
 # 2. 调接口
 curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
   -H "X-API-Key: YOUR_API_KEY"
@@ -157,6 +158,7 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 - **中英文实体映射**与中文支持
 - **2018–2026 历史数据一次买断**（单赛季 $49、全量 $249、带 12 个月更新 $449）
 - 每档标配：射门级 xG 带坐标、传球网络、完整事件流、首发与伤停
+- 无赔率/盘口数据，只有比赛本身数据
 
 共 39 个接口，覆盖赛前、赛中、赛后。
 
@@ -164,7 +166,7 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 
 韩K两个级别的收官段已上线：**韩K1 共 28 场（2026-11-01 到 12-06）、韩K2 共 31 场（11-01 到 12-05）**，带完整积分榜、逐脚射门 xG、事件流与传球网络。真实例子：大田 vs 蔚山（12-06）单场 36 脚带 xG 射门、1,692 个事件、241 条传球边。局限说清：只有收官段、不是全季；韩K赛前预计首发与伤停还没数据。
 
-可跑示例（免 Key 先看样本结构）：[`examples/kleague_xg_pass_network.py`](examples/kleague_xg_pass_network.py) · 免费试用 Key：[opuas.kaimoweb.cloud/go/github](https://opuas.kaimoweb.cloud/go/github)
+可跑示例（免 Key 先看样本结构）：[`examples/kleague_xg_pass_network.py`](examples/kleague_xg_pass_network.py) · 免费 API Key（每天 1,000 次，免绑卡）：[opuas.kaimoweb.cloud/go/github](https://opuas.kaimoweb.cloud/go/github)
 
 你最缺哪个联赛的事件数据？回邮件告诉我们 [hannah@kaimoweb.cloud](mailto:hannah@kaimoweb.cloud)，呼声最高的优先排。
 
@@ -177,8 +179,8 @@ curl https://opuas.kaimoweb.cloud/api/v1/matches/live-feed \
 
 | 套餐 | 价格 | 额度 |
 |---|---|---|
-| Free 免费账户 | $0，免绑卡 | 300 次/天，全接口（近 90 天） |
-| 试用 Trial | 免费 7 天 | 1,000 次/天 |
+| Free 免费账户 | $0，免绑卡 | 1,000 次/天，全接口（近 30 天 + live） |
+| 7 天评估试用 | 免费 7 天 | 5,000 次/天（近 90 天） |
 | Starter | $29/月 | 50,000 次/天 |
 | Pro | $49/月 | 200,000 次/天 |
 | Scale | $99/月 | 1,000,000 次/天 |
